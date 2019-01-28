@@ -7,8 +7,8 @@
 * As a Cree language learner, I want the search for a Cree word to tolerate a query which may be spelled in a non-standard or slightly incorrect way.
 * As a Cree language learner, I want to search for Cree words in Standard Roman Orthography (SRO).
 * As a Cree language learner, I want to search for Cree words in Western Cree syllabics.
-* As a Cree language learner, I want to specify long vowels with macrons (ÄÄ“Ä«Å).
-* As a Cree language learner, I want to specify long vowels with circumflexes (Ã¢ÃªÃ®Ã´).
+* As a Cree language learner, I want to specify long vowels with macrons (āēīō).
+* As a Cree language learner, I want to specify long vowels with circumflexes (âêîô).
 ## Secondary
 * As a Cree language learner, I would like search results to appear in order of usage frequency (corpus-based frequency of base form, or probability of inflected word form based on a weighted computational model).
 * As a Cree language learner, I want to have autocomplete as I type my search term.
@@ -17,8 +17,8 @@
 * As a Cree language learner, I want to search for a Cree word in any inflected word form and see its definition in English, alongside an inflectional paradigm.
 * As a Cree language learner, I want to search for an English word and find Cree translations (i.e. Cree words which are meaning-wise close to the English word).
 * As a Cree language learner, I want to see the linguistic breakdown of my Cree search query.
-* As a Cree language learner, I want to see all written Cree in Standard Roman Orthography with circumflexes (Ã¢ÃªÃ®Ã´).
-* As a Cree language learner, I want to see all written Cree in Standard Roman Orthography with macrons (ÄÄ“Ä«Å).
+* As a Cree language learner, I want to see all written Cree in Standard Roman Orthography with circumflexes (âêîô).
+* As a Cree language learner, I want to see all written Cree in Standard Roman Orthography with macrons (āēīō).
 * As a Cree language learner, I want to see all written Cree in Western Cree syllabics.
 * As a Cree language learner, I want to see all non-definition text written in English.
 * As a Cree language educator, I want to see all non-definition text written in Cree (SRO).
@@ -32,7 +32,7 @@
 * As a Cree language learner, I want to hear recordings of words, by multiple speakers (women and men).
 * As a Cree language learner, I want to see the derivationally related forms of a verb.
 * As a Cree language learner, I want to see expanded additional information about the various linguistic features in the linguistic analysis (e.g. hovering over â€˜Preverb: nitÃ¢wiâ€™ gives the approximate English translation â€˜go and, go to; engaged inâ€™)
-* As a Cree language learner, I want to see additional information about the row/column labels in the paradigm tables (e.g. when hovering over a column/row label, getting e.g. a pop-up window with a more lay translation or explanation for a linguistic term, e.g. â€˜Independentâ€™ <-> â€˜ni/ki formâ€™, â€˜Conjunct <-> â€˜Ãª-formâ€™, â€˜Pluralâ€™ <-> â€˜Manyâ€™, â€˜Locativeâ€™ <-> â€˜in/on/atâ€™, or vice versa, i.e. a linguistic term popped up for a lay term).
+* As a Cree language learner, I want to see additional information about the row/column labels in the paradigm tables (e.g. when hovering over a column/row label, getting e.g. a pop-up window with a more lay translation or explanation for a linguistic term, e.g. ‘Independent’ <-> ‘ni/ki form’, ‘Conjunct <-> ‘ê-form’, ‘Plural’ <-> ‘Many’, ‘Locative’ <-> ‘in/on/at’, or vice versa, i.e. a linguistic term popped up for a lay term).
 # Offline
 ## Secondary
 * As a Cree language learner, I want to access definitions and paradigms offline.
