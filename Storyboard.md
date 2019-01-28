@@ -1,1 +1,1 @@
-[Placeholder]
+![Storyboard](http://cosh.em.slouple.com/CMPUT401/Storyboard.png)
