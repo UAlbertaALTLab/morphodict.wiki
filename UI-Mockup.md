@@ -1,4 +1,4 @@
-## Mobile
+# Mobile
 ### Home
 ![Home](http://cosh.em.slouple.com/CMPUT401/UI/Mobile/Home.png)
 ### Search Result
@@ -6,7 +6,7 @@
 ### Display Word
 ![Display Word](http://cosh.em.slouple.com/CMPUT401/UI/Mobile/Display%20Word.png)
 
-## Desktop
+# Desktop
 ### Home
 ![Home](http://cosh.em.slouple.com/CMPUT401/UI/Web/Home.png)
 ### Search Result
