@@ -13,4 +13,17 @@
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | |
+| **Related Artifacts** | |
+## Search with Special Character
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree language learner |
+| **Goal** | Input Special character in search field |
+| **Trigger** | 1. User wants to include special character in word searching<br>2. Word user searching contain special character |
+| **PreCondition** | Cree language learner knows word or keywords that they are searching for |
+| **PostCondition**| Special character is in search field  |
+| **Flow** | 1. User clicks on specula character button<br> 2.System inputs special character in search field | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
 | **Related Artifacts** |  |
