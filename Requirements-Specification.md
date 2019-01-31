@@ -27,3 +27,29 @@
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
+## Show Definition
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree language learner |
+| **Goal** | Show definition of selected word |
+| **Trigger** | 1. User wants see word definition |
+| **PreCondition** | Cree language learner wants to know the definition of the word listed from search result |
+| **PostCondition**| Shows definition of the word and list of paradigm  |
+| **Flow** | 1. User clicks on word from list shown in ‘Search Result’<br> 2.System gains word information <br> 3. screen move to ‘Display words’, and display information<br> 3.1 result display selected word in form of Cree, English, Syllabic <br> 3.2 Result display shows with special character if contain in word <br> 3.3 Result display shows paradigm| 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+## Change Paradigm Format
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree language learner |
+| **Goal** | See different format paradigm |
+| **Trigger** | 1. User wants see different format of paradigm |
+| **PreCondition** | Cree language learner wants to know more paradigm word |
+| **PostCondition**| Shows list of paradigm in format user chosen  |
+| **Flow** | 1. User clicks on tab of choices for paradigm format in ‘Display words’<br> 2.System gains word for format chosen <br> 3. paradigm area in  ‘Display words’ display in chosen format | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
