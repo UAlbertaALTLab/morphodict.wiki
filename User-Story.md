@@ -3,7 +3,7 @@
 * As a Cree language learner, I want to search for a Cree word in any inflected word form
 * As a Cree language learner, I want to search for an English word and find Cree translations
 * As a Cree language learner, I want to search for words on my smartphone.
-* As a Cree language learner, I want the search to auto-detect whether Iâ€™m searching in English or in Cree.
+* As a Cree language learner, I want the search to auto-detect whether I'm searching in English or in Cree.
 * As a Cree language learner, I want the search for a Cree word to tolerate a query which may be spelled in a non-standard or slightly incorrect way.
 * As a Cree language learner, I want to search for Cree words in Standard Roman Orthography (SRO).
 * As a Cree language learner, I want to search for Cree words in Western Cree syllabics.
