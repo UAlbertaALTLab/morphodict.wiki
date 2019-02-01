@@ -31,7 +31,7 @@
 ## Secondary
 * As a Cree language learner, I want to hear recordings of words, by multiple speakers (women and men).
 * As a Cree language learner, I want to see the derivationally related forms of a verb.
-* As a Cree language learner, I want to see expanded additional information about the various linguistic features in the linguistic analysis (e.g. hovering over â€˜Preverb: nitÃ¢wiâ€™ gives the approximate English translation â€˜go and, go to; engaged inâ€™)
+* As a Cree language learner, I want to see expanded additional information about the various linguistic features in the linguistic analysis (e.g. hovering over ‘Preverb: nitâwi’ gives the approximate English translation ‘go and, go to; engaged in’)
 * As a Cree language learner, I want to see additional information about the row/column labels in the paradigm tables (e.g. when hovering over a column/row label, getting e.g. a pop-up window with a more lay translation or explanation for a linguistic term, e.g. ‘Independent’ <-> ‘ni/ki form’, ‘Conjunct <-> ‘ê-form’, ‘Plural’ <-> ‘Many’, ‘Locative’ <-> ‘in/on/at’, or vice versa, i.e. a linguistic term popped up for a lay term).
 # Offline
 ## Secondary
