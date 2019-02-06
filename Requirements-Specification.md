@@ -1,4 +1,3 @@
-CMPUT401 Use Case
 # Search
 
 ## UC01.01 Search Word
