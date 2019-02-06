@@ -1,5 +1,6 @@
 ***
 [Google Doc](https://docs.google.com/document/d/1vVa3NqsgduowwSek7o9QYqQvqtJghaDciD0HmtXaEwA/edit?usp=sharing)
+<br>Create Cree/Syllabic to English and English to Cree/Syllabic dictionary, that can define and return the linguistic analysis of word.
 ***
 # Search
 ## Primary
