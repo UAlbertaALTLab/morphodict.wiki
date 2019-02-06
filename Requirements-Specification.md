@@ -1,6 +1,7 @@
 [User Story](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/User-Story)
-# Search
-## UC01.01 Search Word
+# Use Cases
+## Search
+### UC01.01 Search Word
 
 US 01.01.01 
 As a Cree language learner, I want to search for a word with Cree word in any inflected word form
@@ -27,7 +28,7 @@ As a Cree language learner, I want to have autocomplete as I type my search term
 | **Extends** | |
 | **Related Artifacts** |  |
 
-## UC01.02 List Search result
+### UC01.02 List Search result
 
 US 01.02.01
 As a Cree language learner, I want the search to auto-detect whether I’m searching in English or in Cree or in Western Cree syllabic
@@ -48,7 +49,7 @@ As a Cree language learner, I want the search for a Cree word to tolerate a quer
 | **Extends** | |
 | **Related Artifacts** |  |
 
-## UC01.03 Search with Special Character
+### UC01.03 Search with Special Character
 
 US 01.03.01 
 As a Cree language learner, I want to specify long vowels with macrons (āēīō).
@@ -69,9 +70,9 @@ As a Cree language learner, I want to specify long vowels with circumflexes (â�
 | **Extends** | Search Word |
 | **Related Artifacts** |  |
 
-# Result
+## Result
 
-## UC02.01 Show Definition
+### UC02.01 Show Definition
 
 US 02.01.01 As a Cree language learner, I want to see its definition in English
 
@@ -107,7 +108,7 @@ As a Cree language learner, I want to see an inflectional paradigm.
 | **Extends** | |
 | **Related Artifacts** |  |
 
-## UC02.02 Change Paradigm Format
+### UC02.02 Change Paradigm Format
 
 US 02.02.01 
 As a Cree language learner, I want to see simplified inflectional paradigms.
@@ -132,9 +133,9 @@ As a Cree language learner, I want to see the derivationally related forms of a 
 | **Extends** | Show Definition |
 | **Related Artifacts** |  |
 
-# General
+## General
 
-## UC03.01 Change Site Language 
+### UC03.01 Change Site Language 
 
 US 03.01.01
 As a Cree language learner, I want to see all non-definition text written in English.
