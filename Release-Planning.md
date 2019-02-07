@@ -3,8 +3,8 @@
 - Back-end: Ryan, Weichen 
 ## Sprint 2 (2 Weeks):
 ### Back-end:
-- Import Dictionary
 - Django Dictionary Models
+- Import Dictionary
 ### Front-end：
 - PWA Files
 - Website Basic Structure
