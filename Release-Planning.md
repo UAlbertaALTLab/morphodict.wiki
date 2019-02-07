@@ -1,3 +1,6 @@
+## General Task Breakdown:
+- Front-end: Sarah
+- Back-end: Ryan, Weichen 
 ## Sprint 1 (2 Weeks):
 ### Back-end:
 - Import Dictionary
