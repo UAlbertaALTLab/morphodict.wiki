@@ -2,6 +2,8 @@
 
 ## [Storyboard](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Storyboard)
 
+## [Project Description](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Project-Description)
+
 ## [Requirements Specification](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Requirements-Specification)
 
 ## [Release Planning](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Release-Planning)
