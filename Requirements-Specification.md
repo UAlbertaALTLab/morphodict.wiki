@@ -43,7 +43,7 @@ As a Cree language learner, I want the search for a Cree word to tolerate a quer
 | **Trigger** | System gains request to search for user input |
 | **PreCondition** | User sends request to search the word |
 | **PostCondition**| Word matches with user input will be listed |
-| **Flow** | 1.System gains request and user input<br>1.1 The system auto-detects the language(English, Cree, Syllabics) of user input<br>2.System converts user input using FST, search word from dictionary source, and gains informations of matching words. <br>3. Screen move to ‘Search Result’<br>4.Lists the word matched the user input | 
+| **Flow** | 1. System gains request and user input<br>1.1 The system auto-detects the language(English, Cree, Syllabics) of user input<br>2. System converts user input using FST, search word from dictionary source, and gains informations of matching words. <br>3. Screen move to ‘Search Result’<br>4. Lists the word matched the user input | 
 | **Exceptions** | 1. System could not find any matching words<br>1.1 Screen move to ‘Search Result’, shows message that there was no result where we lists the word matched the user input | 
 | **Includes**| Search Word |
 | **Extends** | |
@@ -64,7 +64,7 @@ As a Cree language learner, I want to specify long vowels with circumflexes (â�
 | **Trigger** | User wants to include special character in word they are searching for |
 | **PreCondition** | User knows complete or incomplete spelling of word or keywords that they want to search |
 | **PostCondition**| Special character is in search field  |
-| **Flow** | 1. User clicks on special character button<br> 2.System inputs special character in search field | 
+| **Flow** | 1. User clicks on special character button<br> 2. System inputs special character in search field | 
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | Search Word |
@@ -102,7 +102,7 @@ As a Cree language learner, I want to see an inflectional paradigm.
 | **Trigger** | 1. User wants see word definition |
 | **PreCondition** | User wants to know the definition of the word listed from search result |
 | **PostCondition**| Shows definition of the word and paradigm  |
-| **Flow** | 1. User clicks on word from list shown in ‘Search Result’<br> 2. screen move to ‘Display words’, and display information<br> 2.1 result display selected word in form of Cree, English, Syllabic <br> 2.2 Result display shows with special character if contain in word <br> 2.3 Result display shows paradigm| 
+| **Flow** | 1. User clicks on word from list shown in ‘Search Result’<br> 2. screen move to ‘Display words’, and display information<br> 2.1 Result display selected word in form of Cree, English, Syllabic <br> 2.2 Result display shows with special character if contain in word <br> 2.3 Result display shows paradigm| 
 | **Exceptions** | | 
 | **Includes**| List Search Result |
 | **Extends** | |
@@ -127,7 +127,7 @@ As a Cree language learner, I want to see the derivationally related forms of a 
 | **Trigger** | User wants see different format of paradigm |
 | **PreCondition** | User wants to see more or less inflectional paradigm |
 | **PostCondition**| Shows list of paradigm in format user chosen  |
-| **Flow** | 1. User clicks on tab of choices for paradigm format in ‘Display words’<br> 2.System gains word for format chosen <br> 3. Paradigm area in  ‘Display words’ display in chosen format | 
+| **Flow** | 1. User clicks on tab of choices for paradigm format in ‘Display words’<br> 2. System gains word for format chosen <br> 3. Paradigm area in  ‘Display words’ display in chosen format | 
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | Show Definition |
