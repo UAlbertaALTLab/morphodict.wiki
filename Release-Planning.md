@@ -1,14 +1,14 @@
 ## General Task Breakdown:
 - Front-end: Sarah
 - Back-end: Ryan, Weichen 
-## Sprint 1 (2 Weeks):
+## Sprint 2 (2 Weeks):
 ### Back-end:
 - Import Dictionary
 - Django Dictionary Models
 ### Front-end：
 - PWA Files
 - Website Basic Structure
-## Sprint 2 (3 Weeks):
+## Sprint 3 (3 Weeks):
 ### Back-end:
 - Integrate FST
 - Search API
@@ -16,7 +16,7 @@
 - UI Languages
 - AJAX Search
 - UI Components
-## Sprint 3 (2 Weeks):
+## Sprint 4 (2 Weeks):
 ### Back-end:
 - Paradigm API
 ### Front-end：
