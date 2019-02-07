@@ -7,3 +7,5 @@
 
 ## [Release Planning](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Release-Planning)
 
+
+## [High-level Design](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/High-level-Design)
