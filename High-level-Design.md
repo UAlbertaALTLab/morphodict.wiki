@@ -1,0 +1,19 @@
+![UML](http://cosh.em.slouple.com/CMPUT401/UML.png)
+
+---
+
+Front-end sends a request to back-end after a search.
+
+Back-end responds with json that contains a list of Word objects (if the object is Lemma, inflections is empty).
+
+---
+
+Front-end sends a request to back-end for a word details.
+
+Back-end responds with json that contains a Lemma object with inflections filled.
+
+---
+
+Front-end loads language file from server depending on the language code stored in cookies.
+
+Front-end parses the file so that UI elements can load translations if needed.
