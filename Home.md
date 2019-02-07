@@ -9,3 +9,5 @@
 ## [High-level Design](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/High-level-Design)
 
 ## [Glossary](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Glossary)
+
+## [Similar Product](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Similar-Product)
