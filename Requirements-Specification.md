@@ -22,7 +22,7 @@ As a Cree language learner, I want to have autocomplete as I type my search term
 | **Trigger** | User wants to search for word in English to Cree/Syllabic or in Cree/Syllabic to English |
 | **PreCondition** | User knows complete or incomplete spelling of word or keywords that they want to search |
 | **PostCondition**| Sends request to system to search for word/keyword that user input |
-| **Flow** | 1. User input word/keywords that they are searching for<br>1.1 As user input keyword, system show autocomplete of the word in search field<br>2.As the user clicks on ‘submit’ button it send out search request of user input to system | 
+| **Flow** | 1. User input word/keywords that they are searching for<br>1.1 As user input keyword, system show autocomplete of the word in search field<br>2. As the user clicks on ‘submit’ button it send out search request of user input to system | 
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | |
