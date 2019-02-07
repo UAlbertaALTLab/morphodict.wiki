@@ -102,7 +102,7 @@ As a Cree language learner, I want to see an inflectional paradigm.
 | **Trigger** | 1. User wants see word definition |
 | **PreCondition** | User wants to know the definition of the word listed from search result |
 | **PostCondition**| Shows definition of the word and paradigm  |
-| **Flow** | 1. User clicks on word from list shown in ‘Search Result’<br> 2. screen move to ‘Display words’, and display information<br> 2.1 Result display selected word in form of Cree, English, Syllabic <br> 2.2 Result display shows with special character if contain in word <br> 2.3 Result display shows paradigm| 
+| **Flow** | 1. User clicks on word from list shown in ‘Search Result’<br> 2. Screen move to ‘Display words’, and display information<br> 2.1 Result display selected word in form of Cree, English, Syllabic <br> 2.2 Result display shows with special character if contain in word <br> 2.3 Result display shows paradigm| 
 | **Exceptions** | | 
 | **Includes**| List Search Result |
 | **Extends** | |
