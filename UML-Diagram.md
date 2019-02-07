@@ -1,1 +1,1 @@
-![UML_Diagram](https://i.imgur.com/Odeipb3.png)
+![UML_Diagram](http://cosh.em.slouple.com/CMPUT401/UML.png)
