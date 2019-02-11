@@ -1,5 +1,9 @@
-![UML](http://cosh.em.slouple.com/CMPUT401/UML.png)
-
+## Class Models
+![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/UML.png)
+## Import
+![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/Import.png)
+## Request-Respond
+![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/Request-Respond.png)
 ---
 
 Front-end sends a request to back-end after a search.
