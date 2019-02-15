@@ -34,6 +34,7 @@
 ### Back-end:
 - /display? GET Request Handling
 - Deployment Scripts
+- Production Server
 ### Front-end：
 - Display Word Non-functional HTML and CSS Structure
 - Search Result -> Display Word Animation
