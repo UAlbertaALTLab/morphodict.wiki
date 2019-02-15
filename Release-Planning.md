@@ -8,6 +8,7 @@
 - Django Views
 - Paradigm Layouts
 - Dictionary XML Parsing
+- Development Server Instance
 ### Front-end：
 - Generic PWA Caching
 - Home Non-functional HTML and CSS Structure
@@ -32,6 +33,7 @@
 ## Sprint 4 (2 Weeks):
 ### Back-end:
 - /display? GET Request Handling
+- Deployment Scripts
 ### Front-end：
 - Display Word Non-functional HTML and CSS Structure
 - Search Result -> Display Word Animation
