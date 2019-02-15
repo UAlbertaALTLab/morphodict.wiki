@@ -3,7 +3,7 @@
 ## Import
 ![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/Import.png)
 ## Request-Respond
-![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/Request-Respond.png)
+![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/Request-Respond2.png)
 ---
 
 Front-end sends a request to back-end after a search.
