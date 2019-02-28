@@ -353,6 +353,10 @@ US 07.01: Offered Browser Support
 | **Extends** | |
 | **Related Artifacts** |  |
 
+***
+**Offline Functionality
+***
+
 **US 08: Offline Functionality**
 
 US 08.01: Basic Offline Functionality
@@ -386,6 +390,10 @@ US 08.02: Render Time
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
+
+***
+**Administrator & Maitenance Functionality**
+***
 
 **US 09: Administrator Functions**
 
