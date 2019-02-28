@@ -1,166 +1,282 @@
-[User Story](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/User-Story)
-# Use Cases
-## Search
-### UC01.01 Search Word
+***
+[Project Description](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Project-Description)
 
-US 01.01.01 
-As a Cree language learner, I want to search for a word with Cree word in any inflected word form
+***
+**Search**
+***
 
-US 01.01.02 
-As a Cree language learner, I want to search for a word with English 
+**US 01: Search**
 
-US 01.01.03 
-As a Cree language learner, I want to search for word with Western Cree syllabics.
-
-US 01.01.04
-As a Cree language learner, I want to have autocomplete as I type my search term.
+US 01.01: Basic Cree Search
+* US 01.01.01: As a Cree language learner, I want to search for a Cree word in any inflected word form.
+* US 01.01.02: As a Cree language learner, I want to search for Cree words in Standard Roman Orthography (SRO).
+* US 01.01.03: As a Cree language learner, I want to search for Cree words in Western Cree syllabics.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User (Cree language learner, Cree language instructor, …) |
-| **Goal** | Submit word request |
-| **Trigger** | User wants to search for word in English for its Cree/Syllabic translation or in Cree/Syllabic for its English translation |
-| **PreCondition** | User knows complete or incomplete spelling of word or keywords that they want to search |
-| **PostCondition**| Sends request to system to search for word/keyword that user input |
-| **Flow** | 1. User input word/keywords that they are searching for<br>1.1 As user input keyword, system show autocomplete of the word in search field<br>2. As the user clicks on ‘submit’ button it send out search request of user input to system | 
+| **Participating Actors** | Cree Language Learner |
+| **Goal** | The actor is able to enter a search for a Cree word in SRO or syllabic form |
+| **Trigger** |  An actor types a word and clicks search |
+| **PreCondition** | The actor knows the word they want to search. |
+| **PostCondition**| A request is compiled by the system to request a search result retrieval |
+| **Flow** | 1. The actor types in the word they would like to search in either SRO or syllabic form <br> 2. The actor presses search <br> 3. The front-end sends a search request to the back end | 
+| **Exceptions** | The actor enters in invalid characters, to which the system will generate an error message | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 01.02: Basic English Search
+* US 01.02.01: As a Cree language learner, I want to search for an English word and find Cree translations (i.e. Cree words which are meaning-wise close to the English word).
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Learner |
+| **Goal** | The actor is able to enter a search for an English word |
+| **Trigger** |  An actor types a word and clicks search |
+| **PreCondition** | The actor has an English word to search for the Cree translation|
+| **PostCondition**| A request is compiled by the system to request a search result retrieval |
+| **Flow** | 1. The actor types in the word they would like to search in English <br> 2. The actor presses search <br> 3. The front-end sends a search request to the back end | 
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### UC01.02 List Search result
-
-US 01.02.01
-As a Cree language learner, I want the search to auto-detect whether I’m searching in English or in Cree or in Western Cree syllabic
-
-US 01.02.02 
-As a Cree language learner, I want the search for a Cree word to tolerate a query which may be spelled in a non-standard or slightly incorrect way.
+US 01.03: Special Character Search
+* US 01.03.01: As a Cree language learner, I want to specify long vowels with macrons (āēīō).
+* US 01.03.02: As a Cree language learner, I want to specify long vowels with circumflexes (âêîô).
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User (Cree language learner, Cree language instructor, …) |
-| **Goal** | Gain list of words that matches the user input |
-| **Trigger** | System gains request to search for user input |
-| **PreCondition** | User sends request to search the word |
-| **PostCondition**| Word matches with user input will be listed |
-| **Flow** | 1. System gains request and user input<br>1.1 The system auto-detects the language(English, Cree, Syllabics) of user input<br>2. System converts user input using FST, search word from dictionary source, and gains informations of matching words. <br>3. Screen move to ‘Search Result’<br>4. Lists the word matched the user input | 
-| **Exceptions** | 1. System could not find any matching words<br>1.1 Screen move to ‘Search Result’, shows message that there was no result where we lists the word matched the user input | 
-| **Includes**| Search Word |
+| **Participating Actors** | Cree Language Learner |
+| **Goal** | The actor would like to search for a Cree word that contains circumflexes (âêîô) and/or macrons (āēīō). |
+| **Trigger** |  An actor types a word and clicks search |
+| **PreCondition** | The word to be searched contains circumflexes (âêîô) and/or macrons (āēīō) |
+| **PostCondition**| The text box contains a word with circumflexes (âêîô) and/or macrons (āēīō) |
+| **Flow** | 1. The actor types a word to with circumflexes (âêîô) and/or macrons (āēīō) <br> 2. The circumflexes (âêîô) and/or macrons (āēīō) show in the text box | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | US 01.01 |
+| **Related Artifacts** |  |
+
+US 01.04: Informed Search
+* US 01.04.01: As a Cree language learner, I want the search to auto-detect whether I’m searching in English or in Cree.
+* US 01.04.02: As a Cree language learner, I want the search for a Cree word to tolerate a query which may be spelled in a non-standard or slightly incorrect way.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Learner |
+| **Goal** |  |
+| **Trigger** |  An actor types a word and clicks search |
+| **PreCondition** | The actor has entered a word into the search box in either Cree SRO, Cree Syllabic, or English |
+| **PostCondition**| The system can recognize if the word is Cree or English |
+| **Flow** | 1. A search request is sent to the system after US 01.01 or US 02.01 <br> 2. The system determines whether the word is Cree or English | 
+| **Exceptions** | The word is neither Cree nor English, which will return an error that no search results were found| 
+| **Includes**| US 01.01<br>US 02.01 |
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### UC01.03 Search with Special Character
 
-US 01.03.01 
-As a Cree language learner, I want to specify long vowels with macrons (āēīō).
-
-US 01.03.02 
-As a Cree language learner, I want to specify long vowels with circumflexes (âêîô).
+US 01.05: Dictionary Search
+* US 01.05.01: As a Cree language educator, I want to see search results ONLY from certain dictionary sources.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User (Cree language learner, Cree language instructor, …) |
-| **Goal** | Input (a) Special character(s) in search field |
-| **Trigger** | User wants to include special character in word they are searching for |
-| **PreCondition** | User knows complete or incomplete spelling of word or keywords that they want to search |
-| **PostCondition**| Special character is in search field  |
-| **Flow** | 1. User clicks on special character button<br> 2. System inputs special character in search field | 
-| **Exceptions** | | 
+| **Participating Actors** | Cree Language Instructor |
+| **Goal** | The actor searches for a word that only exists inside a specified dictionary |
+| **Trigger** | An actor selects a specific dictionary in addition to their regular search |
+| **PreCondition** | A word has been entered into the search box |
+| **PostCondition**| A request is sent to only find that word in a specific dictionary source |
+| **Flow** | 1. A word is entered <br> 2. The actor selects a dictionary source <br> 3. A request is sent to the server | 
+| **Exceptions** | The searched word does not exist inside that dictionary source, which will return an error that no search results were found | 
 | **Includes**| |
-| **Extends** | Search Word |
+| **Extends** | US 01.01<br>US 02.01 |
 | **Related Artifacts** |  |
 
-## Result
-
-### UC02.01 Show Definition
-
-US 02.01.01 As a Cree language learner, I want to see its definition in English
-
-US 02.01.02 
-As a Cree language learner, I want to see its definition in Cree translations
-* If searching for english to cree (i.e. Cree words which are meaning-wise close to the English word).
-
-US 02.01.03 
-As a Cree language learner, I want to see its definition in Western Cree syllabics.
-
-US 02.01.04 
-As a Cree language learner, I want to see the linguistic breakdown of my Cree search query.
-
-US 02.01.05 
-As a Cree language learner, I want to see all written Cree in Standard Roman Orthography with circumflexes (âêîô).
-
-US 02.01.06 
-As a Cree language learner, I want to see all written Cree in Standard Roman Orthography with macrons (āēīō).
-
-US 02.01.07 
-As a Cree language learner, I want to see an inflectional paradigm.
+US 01.06: Autocomplete Search
+* US 01.06.01: As a Cree language learner, I want to have autocomplete occur as I type my search term.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User (Cree language learner, Cree language instructor, …) |
-| **Goal** | Show definition of selected word |
-| **Trigger** | 1. User wants see word definition |
-| **PreCondition** | User wants to know the definition of the word listed from search result |
-| **PostCondition**| Shows definition of the word and paradigm  |
-| **Flow** | 1. User clicks on word from list shown in ‘Search Result’<br> 2. Screen move to ‘Display words’, and display information<br> 2.1 Result display selected word in form of Cree, English, Syllabic <br> 2.2 Result display shows with special character if contain in word <br> 2.3 Result display shows paradigm| 
+| **Participating Actors** | Cree Language Learner |
+| **Goal** | The actor is able to view possible completions for the word they are searching |
+| **Trigger** | An actor begins typing a word |
+| **PreCondition** | The text box is empty |
+| **PostCondition**| Autocomplete options are presented to the actor underneath the textbox |
+| **Flow** | 1. The actor begins typing a word <br> 2. The system shows possible words given the already entered text below the text box <br> 3. The actor can click an autocomplete word to their search | 
 | **Exceptions** | | 
-| **Includes**| List Search Result |
+| **Includes**| US 01.01<br>US 02.01 |
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### UC02.02 Change Paradigm Format
+***
+**Results**
+***
 
-US 02.02.01 
-As a Cree language learner, I want to see simplified inflectional paradigms.
+**US 02: Display Search Results**
 
-US 02.02.02 
-As a Cree language educator, I want to see full inflectional paradigms.
-
-US 02.02.03 
-As a Cree language learner, I want to see the derivationally related forms of a verb.
-
+US 02.01: Display Search Results
+* US 02.01.01 As a Cree language learner, I want to see a list of all words returned by the search result, and their definition and dictionary source
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User (Cree language learner, Cree language instructor, …) |
-| **Goal** | See different format paradigm |
-| **Trigger** | User wants see different format of paradigm |
-| **PreCondition** | User wants to see more or less inflectional paradigm |
-| **PostCondition**| Shows list of paradigm in format user chosen  |
-| **Flow** | 1. User clicks on tab of choices for paradigm format in ‘Display words’<br> 2. System gains word for format chosen <br> 3. Paradigm area in  ‘Display words’ display in chosen format | 
-| **Exceptions** | | 
-| **Includes**| |
-| **Extends** | Show Definition |
+| **Participating Actors** | Cree Language Learner |
+| **Goal** | A clickable list of all words is returned with their definition and dictionary source |
+| **Trigger** | The response is received from the backend query after a search request is sent |
+| **PreCondition** | A search request was sent by the actor |
+| **PostCondition**| All words matching the search are displayed with their definition and dictionary source |
+| **Flow** | 1. The backend sends the search results to the frontend <br> 2. The front end displays the search results for the actor | 
+| **Exceptions** | No search results were found, which will show an error that their search returned no results | 
+| **Includes**| US 01 |
+| **Extends** | |
 | **Related Artifacts** |  |
 
-## General
-
-### UC03.01 Change Site Language 
-
-US 03.01.01
-As a Cree language learner, I want to see all non-definition text written in English.
-
-US 03.01.02
-As a Cree language educator, I want to see all non-definition text written in Cree (SRO).
-
-US 03.01.03
-As a Cree language educator, I want to see all non-definition text written in Cree (syllabics).
-
-US 03.01.04
-As a Cree language learner, I want to see the inflectional paradigms in Standard Roman Orthography.
-
-US 03.01.05
-As a Cree language learner, I want to see the inflectional paradigms in Western Cree syllabics.
+US 02.02: Search Result Ordering
+* US 02.02.01: As a Cree language learner, I would like search results to appear in order of usage frequency (corpus-based frequency of base form, or probability of inflected word form based on a weighted computational model).
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User (Cree language learner, Cree language instructor, …) |
-| **Goal** | Change the web page language |
-| **Trigger** | User wants to change the web page language |
-| **PreCondition** | User chose to change the web page language from choice of English, Cree, Syllabic  |
-| **PostCondition**| Web page shown using language chosen  |
-| **Flow** | 1. User clicks on language at top right of any interface<br> 2. System reloads the same page <br> 3. Web page displays in language chosen | 
+| **Participating Actors** | Cree Language Learner |
+| **Goal** | The displayed word results are in order of their weighted computational model |
+| **Trigger** | The response is received from the backend query after a search request is sent |
+| **PreCondition** | A search request was sent by the actor |
+| **PostCondition**| All words matching the search are displayed with their definition and dictionary source in order of their weighted computational model|
+| **Flow** | 1.The search results are sorted<br> 2. The backend sends the search results to the frontend <br>3. The front end displays the search results for the actor  | 
+| **Exceptions** | | 
+| **Includes**| US 02.02 |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+**US 03: Display Word Information**
+
+US 03.01: Basic Word Information
+* US 03.01.01: As a Cree language learner, I want the ability to click on a word in the search results, and have it display the linguistic breakdown
+* US 03.01.02: As a Cree language learner, I want the ability to click on a word in the search results, and have it display the definition
+* US 03.01.03: As a Cree language learner, I want the ability to click on a word in the search results, and have it display the paradigms.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Learner |
+| **Goal** | The linguistic breakdown, definition and paradigms of the word are displayed |
+| **Trigger** | The actor clicks on a word from their search results |
+| **PreCondition** | There are 1 or more search results returned |
+| **PostCondition**| The specified information on that word is displayed |
+| **Flow** | 1. The actor clicks on a word in their search results<br>2. The system displays the word's information | 
 | **Exceptions** | | 
 | **Includes**| |
+| **Extends** | US 02.02 |
+| **Related Artifacts** | US 02.01 |
+
+US 03.02: Audio Recordings
+* US 03.02.01: As a Cree language learner, I want to hear recordings of words, by multiple speakers (women and men).
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Learner  |
+| **Goal** | An actor can hear recordings of Cree words spoken by multiple speakers (both men and women) |
+| **Trigger** | The actor clicks on a word from their search results |
+| **PreCondition** | There are 1 or more search results returned |
+| **PostCondition**| The recordings for that word are displayed |
+| **Flow** | 1. The actor clicks on a word in their search results<br>2. The system displays the word's recordings in addition to basic word information | 
+| **Exceptions** | There are no audio recordings available for this word, which will cause the button to become unclickable | 
+| **Includes**| US 03.01 |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 03.03: Linguistic Features
+* US 03.02.02: As a Cree language learner, I want to see expanded additional information about the various linguistic features in the linguistic analysis (e.g. hovering over ‘Preverb: nitâwi’ gives the approximate English translation ‘go and, go to; engaged in’)
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Learner  |
+| **Goal** | An actor can expand the information of the various linguistic features in the linguistic analysis |
+| **Trigger** | The actor hovers over portions of the linguistic analysis |
+| **PreCondition** | There are 1 or more search results returned |
+| **PostCondition**| A hover over window shows giving more information about the portion that the actor is hovering over |
+| **Flow** | 1. The actor hovers over a portion of the linguistic analysis<br>2. The system displays further information in a hover-over window| 
+| **Exceptions** | There is no additional information for a portion, so it will not show any extra information | 
+| **Includes**| US 03.01 |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 03.04: Derivational Related Verb Forms
+* US 03.02.03: As a Cree language learner, I want to see the derivationally related forms of a verb.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Learner  |
+| **Goal** | An actor can view the derivationally related forms of a verb |
+| **Trigger** | The actor clicks on a word from their search results  |
+| **PreCondition** | The word selected is a verb |
+| **PostCondition**| The derivationally related forms are displayed |
+| **Flow** | 1. The actor clicks on a word in their search results<br>2. The system displays the verbs derivationally related forms in addition to the basic information | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | US 03.01 |
+| **Related Artifacts** |  |
+
+**US 04: Display Paradigms**
+
+US 04.01: Simple Paradigm Display
+* US 04.01.01: As a Cree language learner, I want to see simplified inflectional paradigms.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Learner  |
+| **Goal** | The simple inflectional paradigms for the word are shown  |
+| **Trigger** | The actor clicks on a word from their search results |
+| **PreCondition** | There are 1 or more search results returned |
+| **PostCondition**| The simple inflectional paradigms for that word are shown |
+| **Flow** | 1. The actor clicks on a word in their search results<br>2. The system displays the simple inflectional paradigms in the table | 
+| **Exceptions** | | 
+| **Includes**| US 03.01 |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 04.02: Full Paradigm Display
+* US 04.02.01: As a Cree language educator, I want to see full inflectional paradigms.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Educator  |
+| **Goal** | The full inflectional paradigms for the word are shown  |
+| **Trigger** | The actor clicks on a word from their search results |
+| **PreCondition** | There are 1 or more search results returned |
+| **PostCondition**| The full inflectional paradigms for that word are shown |
+| **Flow** | 1. The clicks the 'Full Inflections' tab on the table<br>2. The system displays the full inflectional paradigms in the table | 
+| **Exceptions** | | 
+| **Includes**| US 04.01 |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 04.03: Paradigm Language Modification
+* US 04.03.01: As a Cree language learner, I want to see the inflectional paradigms for words in Standard Roman Orthography.
+* US 04.03.02: As a Cree language learner, I want to see the inflectional paradigms in Western Cree syllabics.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Learner |
+| **Goal** | The actor can choose to view the inflectional paradigms in either SRO or syllabic format |
+| **Trigger** | The actor toggles the button to show either SRO or syllabic format |
+| **PreCondition** | Paradigms are shown in the default format (Standard Roman Orthography) |
+| **PostCondition**| Paradigms can be viewed in either SRO or syllabic form |
+| **Flow** | 1.The inflectional paradigms are displayed<br>2.The actor toggles the button to choose between formats<br>3.The actor views the inflectional paradigms in their chosen format | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | US 04.01<br>US 04.02|
+| **Related Artifacts** |  |
+
+US 04.04: Additional Paradigm Information through Hovering
+* US 04.04.01: As a Cree language learner, I want to see additional information about the row/column labels in the paradigm tables (e.g. when hovering over a column/row label, getting e.g. a pop-up window with a more lay translation or explanation for a linguistic term, e.g. ‘Independent’ <-> ‘ni/ki form’, ‘Conjunct <-> ‘ê-form’, ‘Plural’ <-> ‘Many’, ‘Locative’ <-> ‘in/on/at’, or vice versa, i.e. a linguistic term popped up for a lay term).
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Learner |
+| **Goal** | An actor can view additional information about the paradigm tables |
+| **Trigger** | The actor hovers over portions of the paradigm tables |
+| **PreCondition** | The paradigm table has been displayed |
+| **PostCondition**| A hover over window shows giving more information about the portion that the actor is hovering over |
+| **Flow** | 1. The actor hovers over a portion of the paradigm table<br>2. The system displays further information in a hover-over window| 
+| **Exceptions** | There is no additional information for a portion, so it will not show any extra information | 
+| **Includes**| US 04.01<br>US 04.02 |
 | **Extends** | |
 | **Related Artifacts** |  |
