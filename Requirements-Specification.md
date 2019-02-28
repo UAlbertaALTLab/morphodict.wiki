@@ -352,3 +352,89 @@ US 07.01: Offered Browser Support
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
+
+**US 08: Offline Functionality**
+
+US 08.01: Basic Offline Functionality
+* US 08.01.01: As a Cree language learner, I want to access definitions and paradigms offline.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Learner |
+| **Goal** | The actor is able to access definitions and paradigms offline  |
+| **Trigger** | The actor attempts to access definitions and paradigms |
+| **PreCondition** | The actor is not connected to the internet  |
+| **PostCondition**| The definitions and paradigms are displayed to the user, despite their lack of connectivity |
+| **Flow** | 1.The actor attempts to access the definitions and paradigms<br>2. The system recognizes the actor is offline<br>3. The system displays the definitions and paradigms | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 08.02: Render Time
+* US 08.02.01: As a Cree language learner, I want to see pages render in under 1 second in offline-mode. 
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Learner |
+| **Goal** | A page is rendered in under 1 second in offline-mode |
+| **Trigger** | A request for definitions and paradigms is sent |
+| **PreCondition** | The actor is offline |
+| **PostCondition**| The page is rendered in under 1 second |
+| **Flow** | 1. An offline request is sent<br>2. The page is rendered in under 1 second | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+**US 09: Administrator Functions**
+
+US 09.01: Data Updating
+* US 09.01.01: As an Administrator, I want to integrate words from multiple dictionary sources.
+* US 09.01.02: As an Administrator, I want to make updates to paradigm layouts.
+* US 09.01.03: As an Administrator, I want an easy way (such as a spreadsheet) to add new words to the dictionary AND the computational model.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Website Administrator |
+| **Goal** | The website administrator can updated data sources (dictionary/paradigm layouts) to the application |
+| **Trigger** | A data source requires change |
+| **PreCondition** | The website administrator has the updated data source |
+| **PostCondition**| The updated data source is reflected in the application |
+| **Flow** | 1. The administrator uploads a new file to the server<br> 2. The server processes that file into the database<br> 3. The server reboots to reflect the new information in future searches | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 09.02: Further Language Integration
+* US 09.02.01: As a software maintainer, I would like to adapt the codebase for use with other, richly inflectional languages, unrelated to Cree (e.g. Tsuut’ina [Dene], Haida [isolate], or Nakoda [Siouan]).
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Software Maintainer |
+| **Goal** | The website can be expanded to include different inflectional languages that are not related to cree |
+| **Trigger** | The software maintainer has the structure for a new inflectional language |
+| **PreCondition** | The language does not yet exist inside the cree dictionary |
+| **PostCondition**| The language's information now exists inside the application's databases |
+| **Flow** | 1.The software maintainer uploads relevant files to the applications sources<br>2.The software maintainer executes the script to have information uploaded to the system | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 09.03: Web-Crawler Optimization
+* US 09.03.01: As a software maintainer, I want each word and word form to be indexable by web crawlers (e.g., by specifying a sitemap.xml), so that inflected forms of words appear in web search results (e.g., Google, Bing, DuckDuckGo).
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Software Maintainer  |
+| **Goal** | The words and word forms can be found in popular search engines |
+| **Trigger** | A user of the system searches a popular search engine for a word, and cree dictionary has results available there |
+| **PreCondition** | The word exists inside cree dictionary |
+| **PostCondition**| The word appears in the search engine's search results |
+| **Flow** | 1.A user of the system searches the search engine for a cree word<br>2.Some of the search engine's results returned are from the cree dictionary domain<br>3.The user can select the search result and be brought to the relevant page in cree dictionary | 
+| **Exceptions** | The word does not exist inside cree dictionary, and therefore will not appear in the search engine's results| 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
