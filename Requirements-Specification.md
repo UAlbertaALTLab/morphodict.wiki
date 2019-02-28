@@ -354,7 +354,7 @@ US 07.01: Offered Browser Support
 | **Related Artifacts** |  |
 
 ***
-**Offline Functionality
+**Offline Functionality**
 ***
 
 **US 08: Offline Functionality**
@@ -443,6 +443,136 @@ US 09.03: Web-Crawler Optimization
 | **PostCondition**| The word appears in the search engine's search results |
 | **Flow** | 1.A user of the system searches the search engine for a cree word<br>2.Some of the search engine's results returned are from the cree dictionary domain<br>3.The user can select the search result and be brought to the relevant page in cree dictionary | 
 | **Exceptions** | The word does not exist inside cree dictionary, and therefore will not appear in the search engine's results| 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 09.04: Refactoring
+* US 09.04.01: As a software maintainer, I want a clear refactor plan that describes how the codebase can be accommodated to add features in the future. Refactoring implies the presence of automated testing.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Software Maintainer  |
+| **Goal** |  |
+| **Trigger** |  |
+| **PreCondition** |  |
+| **PostCondition**|  |
+| **Flow** |  | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 09.05: Continuous Integration
+* US 09.05.01: As a software maintainer, I want tests to automatically run in continuous integration on push.
+* US 09.05.02: As a software maintainer, I want changes deployed to production automatically when the build passes continuous integration.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Software Maintainer  |
+| **Goal** |  |
+| **Trigger** |  |
+| **PreCondition** |  |
+| **PostCondition**|  |
+| **Flow** |  | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 09.06: Code Style
+* US 09.06.01: As a software maintainer, I want a code style guide to automatically be enforced.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Software Maintainer  |
+| **Goal** |  |
+| **Trigger** |  |
+| **PreCondition** |  |
+| **PostCondition**|  |
+| **Flow** |  | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 09.07: Documentation
+* US 09.07.01: As a software maintainer, I want documentation for all subsystems.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Software Maintainer  |
+| **Goal** |  |
+| **Trigger** |  |
+| **PreCondition** |  |
+| **PostCondition**|  |
+| **Flow** |  | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 09.08: Development Environment
+* US 09.08.01: As a software maintainer, I want to set up a new development environment with a single, easy-to-type command.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Software Maintainer  |
+| **Goal** |  |
+| **Trigger** |  |
+| **PreCondition** |  |
+| **PostCondition**|  |
+| **Flow** |  | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 09.09: Testing
+* US 09.09.01: As a software maintainer, I want to know the test coverage of the primary branch.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Software Maintainer  |
+| **Goal** |  |
+| **Trigger** |  |
+| **PreCondition** |  |
+| **PostCondition**|  |
+| **Flow** |  | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 09.10: Hosting
+* US 09.10.01: As a software maintainer, I want the site to be hosted exclusively over HTTPS.
+* US 09.10.02: As a software maintainer, I want the server to do the minimum amount of work per each request—especially when rendering a page containing a paradigm.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Software Maintainer  |
+| **Goal** |  |
+| **Trigger** |  |
+| **PreCondition** |  |
+| **PostCondition**|  |
+| **Flow** |  | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 09.11: String Formatting
+* US 09.11.01: As a software maintainer, I want strings to be stored and compared using the NFC Unicode normalization form.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Software Maintainer  |
+| **Goal** |  |
+| **Trigger** |  |
+| **PreCondition** |  |
+| **PostCondition**|  |
+| **Flow** |  | 
+| **Exceptions** | | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
