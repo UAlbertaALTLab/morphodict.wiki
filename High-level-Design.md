@@ -1,6 +1,8 @@
+## Import Sprint 2
+![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/Import_Sprint2.png)
 ## Class Models
 ![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/UML.png)
-## Import
+## Import Sprint 1
 ![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/Import.png)
 ## Request-Respond
 ![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/Request-Respond.png)
