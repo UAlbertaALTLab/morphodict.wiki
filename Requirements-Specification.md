@@ -1,3 +1,7 @@
+***
+[Project Description](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Project-Description)
+
+***
 **Search**
 ***
 
@@ -66,7 +70,7 @@ US 01.04: Informed Search
 | **PreCondition** | The actor has entered a word into the search box in either Cree SRO, Cree Syllabic, or English |
 | **PostCondition**| The system can recognize if the word is Cree or English |
 | **Flow** | 1. A search request is sent to the system after US 01.01 or US 02.01 <br> 2. The system determines whether the word is Cree or English | 
-| **Exceptions** | The word is neither Cree nor English, which will return an error that no search results were found| 
+| **Exceptions** | The word is neither cree nor english, which will return an error that no search results were found| 
 | **Includes**| US 01.01<br>US 02.01 |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -80,7 +84,7 @@ US 01.05: Dictionary Search
 | **Participating Actors** | Cree Language Instructor |
 | **Goal** | The actor searches for a word that only exists inside a specified dictionary |
 | **Trigger** | An actor selects a specific dictionary in addition to their regular search |
-| **PreCondition** | A word has been entered into the search box |
+| **PreCondition** | A word has been entered into the seach box |
 | **PostCondition**| A request is sent to only find that word in a specific dictionary source |
 | **Flow** | 1. A word is entered <br> 2. The actor selects a dictionary source <br> 3. A request is sent to the server | 
 | **Exceptions** | The searched word does not exist inside that dictionary source, which will return an error that no search results were found | 
@@ -89,7 +93,7 @@ US 01.05: Dictionary Search
 | **Related Artifacts** |  |
 
 US 01.06: Autocomplete Search
-* US 01.06.01: As a Cree language learner, I want to have autocomplete occur as I type my search term.
+* US 01.06.01: As a Cree language learner, I want to have autocomplete as I type my search term.
 
 |  Category | Description |   
 |---|---|  
@@ -119,7 +123,7 @@ US 02.01: Display Search Results
 | **Goal** | A clickable list of all words is returned with their definition and dictionary source |
 | **Trigger** | The response is received from the backend query after a search request is sent |
 | **PreCondition** | A search request was sent by the actor |
-| **PostCondition**| All words matching the search are displayed with their definition and dictionary source |
+| **PostCondition**| All words matching the seach are displayed with their definition and dictionary source |
 | **Flow** | 1. The backend sends the search results to the frontend <br> 2. The front end displays the search results for the actor | 
 | **Exceptions** | No search results were found, which will show an error that their search returned no results | 
 | **Includes**| US 01 |
@@ -135,8 +139,8 @@ US 02.02: Search Result Ordering
 | **Goal** | The displayed word results are in order of their weighted computational model |
 | **Trigger** | The response is received from the backend query after a search request is sent |
 | **PreCondition** | A search request was sent by the actor |
-| **PostCondition**| All words matching the search are displayed with their definition and dictionary source in order of their weighted computational model|
-| **Flow** | 1.The search results are sorted<br> 2. The backend sends the search results to the frontend <br>3. The front end displays the search results for the actor  | 
+| **PostCondition**| All words matching the seach are displayed with their definition and dictionary source in order of their weighted computational model|
+| **Flow** | 1.The search results are sorted<br> 2.The backend sends the search results to the frontend <br>3. The front end displays the search results for the actor  | 
 | **Exceptions** | | 
 | **Includes**| US 02.02 |
 | **Extends** | |
@@ -173,7 +177,7 @@ US 03.02: Audio Recordings
 | **PreCondition** | There are 1 or more search results returned |
 | **PostCondition**| The recordings for that word are displayed |
 | **Flow** | 1. The actor clicks on a word in their search results<br>2. The system displays the word's recordings in addition to basic word information | 
-| **Exceptions** | There are no audio recordings available for this word, which will cause the button to become unclickable | 
+| **Exceptions** | There is no audio recordings available for this word, which will cause the button to become unclickable | 
 | **Includes**| US 03.01 |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -188,7 +192,7 @@ US 03.03: Linguistic Features
 | **Trigger** | The actor hovers over portions of the linguistic analysis |
 | **PreCondition** | There are 1 or more search results returned |
 | **PostCondition**| A hover over window shows giving more information about the portion that the actor is hovering over |
-| **Flow** | 1. The actor hovers over a portion of the linguistic analysis<br>2. The system displays further information in a hover-over window| 
+| **Flow** | 1. The actor hovers over a portion of the linguistic analysis<br>2. The system displays the further information in a hover-over window| 
 | **Exceptions** | There is no additional information for a portion, so it will not show any extra information | 
 | **Includes**| US 03.01 |
 | **Extends** | |
@@ -271,8 +275,84 @@ US 04.04: Additional Paradigm Information through Hovering
 | **Trigger** | The actor hovers over portions of the paradigm tables |
 | **PreCondition** | The paradigm table has been displayed |
 | **PostCondition**| A hover over window shows giving more information about the portion that the actor is hovering over |
-| **Flow** | 1. The actor hovers over a portion of the paradigm table<br>2. The system displays further information in a hover-over window| 
+| **Flow** | 1. The actor hovers over a portion of the paradigm table<br>2. The system displays the further information in a hover-over window| 
 | **Exceptions** | There is no additional information for a portion, so it will not show any extra information | 
 | **Includes**| US 04.01<br>US 04.02 |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+***
+**General**
+***
+**US 05: Change site Language**
+
+US 05.01: Primary Language View
+* US 05.01.01: As a Cree language learner, I want to see all written Cree in Western Cree syllabics.
+* US 05.01.02: As a Cree language learner, I want to see all non-definition text written in English.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Learner |
+| **Goal** | The actor is able to toggle the Cree language display to either SRO or syllabic form |
+| **Trigger** | The actor clicks the toggle button to change the Cree language display format |
+| **PreCondition** | Cree words are displayed on the screen |
+| **PostCondition**| The Cree words are now shown in the actors specified format |
+| **Flow** | 1. The actor toggles the button to the language they would like the Cree words to be displayed in<br>2. The system changes all Cree words to that formatting | 
+| **Exceptions** | There is no valid translation from SRO sro to syllabic format, so the format will remain in SRO | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+US 05.02: Secondary Language View
+* US 05.02.01: As a Cree language educator, I want to see all non-definition text written in Cree (SRO).
+* US 05.02.02: As a Cree language educator, I want to see all non-definition text written in Cree (syllabics).
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Educator |
+| **Goal** | The actor is able to toggle the language display to either English, Cree SRO or Cree syllabic form |
+| **Trigger** | The actor clicks the toggle button to change the language display format |
+| **PreCondition** | Words are displayed on the screen |
+| **PostCondition**| The words are now shown in the actors specified format |
+| **Flow** | 1. The actor toggles the button to the language they would like the words to be displayed in<br>2. The system changes all words to that formatting | 
+| **Exceptions** | There is no valid translation from one format to another, so the format will remain in its original form| 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+**US 06: Browser Extension**
+
+US 06.01: Browser Extension Functionality
+* US 06.01.01: As a Cree language learner, I want to be able to invoke the dictionary by clicking a Cree word on a webpage, and get a pop-up window with the lemma/base form of the word and the English translation of the lemma (i.e., like a browser extension).
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Learner |
+| **Goal** | The actor can select cree words on external webpages and have the english translation and definition shown |
+| **Trigger| An actor clicks on a cree word in an external webpage |
+| **PreCondition** | A cree word exists in an external web page |
+| **PostCondition**| The english translation and definition is shown in an over-window display |
+| **Flow** | 1.A cree word is highlighted<br>2.The actor clicks on the highlighted cree word<br>3. An over-window display is shown with the english translation and definition | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+**US 07: Browser Support**
+
+US 07.01: Offered Browser Support
+* US 07.01.01: As a Cree language learner, I want to search for words on my smartphone.
+* US 07.01.02: As a Cree language educator, I want to access all online features in Internet Explorer 11.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Cree Language Learner, Cree Language Educator |
+| **Goal** | An actor can view the webpages and all its functionality either on a smartphone or in Internet Explorer 11 |
+| **Trigger** | An actor opens the webpage on either a smartphone or Internet Explorer 11 |
+| **PreCondition** | The actor has a smartphone or Internet Explorer 11 and is connected to the internet|
+| **PostCondition**| The webpage is shown with full functionality |
+| **Flow** | 1.The actor navigates to our webpage on either a smartphone or Internet Explorer 11<br>2. The webpage is displayed to the actor in fully functional form | 
+| **Exceptions** | | 
+| **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
