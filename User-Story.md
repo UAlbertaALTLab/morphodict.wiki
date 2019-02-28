@@ -1,28 +1,29 @@
-***
-[Project Description](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Project-Description)
-***
 **Search**
-
 ***
+
 **US 01: Search**
 
-US 01.01: Basic Search
-* US 01.01.01: As a Cree language learner, I want to search for a Cree word in any inflected word form and see its definition in English, alongside an inflectional paradigm.
-* US 01.01.02: As a Cree language learner, I want to search for an English word and find Cree translations (i.e. Cree words which are meaning-wise close to the English word).
-* US 01.01.03: As a Cree language learner, I want to search for Cree words in Standard Roman Orthography (SRO).
-* US 01.01.04: As a Cree language learner, I want to search for Cree words in Western Cree syllabics.
-* US 01.01.05: As a Cree language learner, I want to specify long vowels with macrons (āēīō).
-* US 01.01.06: As a Cree language learner, I want to specify long vowels with circumflexes (âêîô).
+US 01.01: Basic Cree Search
+* US 01.01.01: As a Cree language learner, I want to search for a Cree word in any inflected word form.
+* US 01.01.02: As a Cree language learner, I want to search for Cree words in Standard Roman Orthography (SRO).
+* US 01.01.03: As a Cree language learner, I want to search for Cree words in Western Cree syllabics.
 
-US 01.02: Informed Search
-* US 01.02.01: As a Cree language learner, I want the search to auto-detect whether I’m searching in English or in Cree.
-* US 01.02.02: As a Cree language learner, I want the search for a Cree word to tolerate a query which may be spelled in a non-standard or slightly incorrect way.
+US 01.02: Basic English Search
+* US 01.02.01: As a Cree language learner, I want to search for an English word and find Cree translations (i.e. Cree words which are meaning-wise close to the English word).
 
-US 01.03: Dictionary Search
-* US 01.03.01: As a Cree language educator, I want to see search results ONLY from certain dictionary sources.
+US 01.03: Special Character Search
+* US 01.03.01: As a Cree language learner, I want to specify long vowels with macrons (āēīō).
+* US 01.03.02: As a Cree language learner, I want to specify long vowels with circumflexes (âêîô).
 
-US 01.04: Autocomplete Search
-* As a Cree language learner, I want to have autocomplete as I type my search term.
+US 01.04: Informed Search
+* US 01.04.01: As a Cree language learner, I want the search to auto-detect whether I’m searching in English or in Cree.
+* US 01.04.02: As a Cree language learner, I want the search for a Cree word to tolerate a query which may be spelled in a non-standard or slightly incorrect way.
+
+US 01.05: Dictionary Search
+* US 01.05.01: As a Cree language educator, I want to see search results ONLY from certain dictionary sources.
+
+US 01.06: Autocomplete Search
+* US 01.06.01: As a Cree language learner, I want to have autocomplete as I type my search term.
 
 ***
 **Results**
@@ -43,18 +44,21 @@ US 03.01: Basic Word Information
 * US 03.01.02: As a Cree language learner, I want the ability to click on a word in the search results, and have it display the definition
 * US 03.01.03: As a Cree language learner, I want the ability to click on a word in the search results, and have it display the paradigms.
 
-US 03.02: Additional Word Information
+US 03.02: Audio Recordings
 * US 03.02.01: As a Cree language learner, I want to hear recordings of words, by multiple speakers (women and men).
+
+US 03.03: Linguistic Features
 * US 03.02.02: As a Cree language learner, I want to see expanded additional information about the various linguistic features in the linguistic analysis (e.g. hovering over ‘Preverb: nitâwi’ gives the approximate English translation ‘go and, go to; engaged in’)
+
+US 03.04: Derivational Related Verb Forms
 * US 03.02.03: As a Cree language learner, I want to see the derivationally related forms of a verb.
-* US 03.02.04: As a Cree language learner, I want to see expanded additional information about the various linguistic features in the linguistic analysis (e.g. hovering over ‘Preverb: nitâwi’ gives the approximate English translation ‘go and, go to; engaged in’)
 
 **US 04: Display Paradigms**
 
 US 04.01: Simple Paradigm Display
 * US 04.01.01: As a Cree language learner, I want to see simplified inflectional paradigms.
 
-US 04.02: Simple Paradigm Display
+US 04.02: Full Paradigm Display
 * US 04.02.01: As a Cree language educator, I want to see full inflectional paradigms.
 
 US 04.03: Paradigm Language Modification
@@ -63,6 +67,7 @@ US 04.03: Paradigm Language Modification
 
 US 04.04: Additional Paradigm Information through Hovering
 * US 04.04.01: As a Cree language learner, I want to see additional information about the row/column labels in the paradigm tables (e.g. when hovering over a column/row label, getting e.g. a pop-up window with a more lay translation or explanation for a linguistic term, e.g. ‘Independent’ <-> ‘ni/ki form’, ‘Conjunct <-> ‘ê-form’, ‘Plural’ <-> ‘Many’, ‘Locative’ <-> ‘in/on/at’, or vice versa, i.e. a linguistic term popped up for a lay term).
+
 ***
 **General**
 ***
@@ -87,6 +92,10 @@ US 07.01: Offered Browser Support
 * US 07.01.01: As a Cree language learner, I want to search for words on my smartphone.
 * US 07.01.02: As a Cree language educator, I want to access all online features in Internet Explorer 11.
 
+***
+**Offline Functionality**
+***
+
 **US 08: Offline Functionality**
 
 US 08.01: Basic Offline Functionality
@@ -94,6 +103,10 @@ US 08.01: Basic Offline Functionality
 
 US 08.02: Render Time
 * US 08.02.01: As a Cree language learner, I want to see pages render in under 1 second in offline-mode. 
+
+***
+**Administrator & Maitenance Functionality**
+***
 
 **US 09: Administrator Functions**
 
@@ -130,6 +143,7 @@ US 09.09: Testing
 US 09.10: Hosting
 * US 09.10.01: As a software maintainer, I want the site to be hosted exclusively over HTTPS.
 * US 09.10.02: As a software maintainer, I want the server to do the minimum amount of work per each request—especially when rendering a page containing a paradigm.
+
 
 US 09.11: String Formatting
 * US 09.11.01: As a software maintainer, I want strings to be stored and compared using the NFC Unicode normalization form.
