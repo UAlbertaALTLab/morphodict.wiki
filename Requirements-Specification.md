@@ -15,7 +15,7 @@ US 01.01: Basic Cree Search
 | **Trigger** |  An actor types a word and clicks search |
 | **PreCondition** | The actor knows the word they want to search. |
 | **PostCondition**| A request is compiled by the system to request a search result retrieval |
-| **Flow** | 1. The actor types in the word they would like to search in either SRO or syllabic form <br> 2. The actor presses search <br> 3. The front-end sends a search request to the back end | 
+| **Flow** |1. The actor types in the word they would like to search in either SRO or syllabic form <br>2. The actor presses search <br>3. The front-end sends a search request to the back end | 
 | **Exceptions** | The actor enters in invalid characters, to which the system will generate an error message | 
 | **Includes**| |
 | **Extends** | |
@@ -31,7 +31,7 @@ US 01.02: Basic English Search
 | **Trigger** |  An actor types a word and clicks search |
 | **PreCondition** | The actor has an English word to search for the Cree translation|
 | **PostCondition**| A request is compiled by the system to request a search result retrieval |
-| **Flow** | 1. The actor types in the word they would like to search in English <br> 2. The actor presses search <br> 3. The front-end sends a search request to the back end | 
+| **Flow** |1. The actor types in the word they would like to search in English <br>2. The actor presses search <br> 3. The front-end sends a search request to the back end | 
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | |
@@ -48,7 +48,7 @@ US 01.03: Special Character Search
 | **Trigger** |  An actor types a word and clicks search |
 | **PreCondition** | The word to be searched contains circumflexes (âêîô) and/or macrons (āēīō) |
 | **PostCondition**| The text box contains a word with circumflexes (âêîô) and/or macrons (āēīō) |
-| **Flow** | 1. The actor types a word to with circumflexes (âêîô) and/or macrons (āēīō) <br> 2. The circumflexes (âêîô) and/or macrons (āēīō) show in the text box | 
+| **Flow** |1. The actor types a word to with circumflexes (âêîô) and/or macrons (āēīō) <br>2. The circumflexes (âêîô) and/or macrons (āēīō) show in the text box | 
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | US 01.01 |
@@ -65,7 +65,7 @@ US 01.04: Informed Search
 | **Trigger** |  An actor types a word and clicks search |
 | **PreCondition** | The actor has entered a word into the search box in either Cree SRO, Cree Syllabic, or English |
 | **PostCondition**| The system can recognize if the word is Cree or English |
-| **Flow** | 1. A search request is sent to the system after US 01.01 or US 02.01 <br> 2. The system determines whether the word is Cree or English | 
+| **Flow** |1. A search request is sent to the system after US 01.01 or US 02.01 <br>2. The system determines whether the word is Cree or English | 
 | **Exceptions** | The word is neither cree nor english, which will return an error that no search results were found| 
 | **Includes**| US 01.01<br>US 02.01 |
 | **Extends** | |
@@ -82,7 +82,7 @@ US 01.05: Dictionary Search
 | **Trigger** | An actor selects a specific dictionary in addition to their regular search |
 | **PreCondition** | A word has been entered into the seach box |
 | **PostCondition**| A request is sent to only find that word in a specific dictionary source |
-| **Flow** | 1. A word is entered <br> 2. The actor selects a dictionary source <br> 3. A request is sent to the server | 
+| **Flow** |1. A word is entered <br>2. The actor selects a dictionary source <br>3. A request is sent to the server | 
 | **Exceptions** | The searched word does not exist inside that dictionary source, which will return an error that no search results were found | 
 | **Includes**| |
 | **Extends** | US 01.01<br>US 02.01 |
@@ -98,7 +98,7 @@ US 01.06: Autocomplete Search
 | **Trigger** | An actor begins typing a word |
 | **PreCondition** | The text box is empty |
 | **PostCondition**| Autocomplete options are presented to the actor underneath the textbox |
-| **Flow** | 1. The actor begins typing a word <br> 2. The system shows possible words given the already entered text below the text box <br> 3. The actor can click an autocomplete word to their search | 
+| **Flow** |1. The actor begins typing a word <br>2. The system shows possible words given the already entered text below the text box <br>3. The actor can click an autocomplete word to their search | 
 | **Exceptions** | | 
 | **Includes**| US 01.01<br>US 02.01 |
 | **Extends** | |
@@ -120,7 +120,7 @@ US 02.01: Display Search Results
 | **Trigger** | The response is received from the backend query after a search request is sent |
 | **PreCondition** | A search request was sent by the actor |
 | **PostCondition**| All words matching the seach are displayed with their definition and dictionary source |
-| **Flow** | 1. The backend sends the search results to the frontend <br> 2. The front end displays the search results for the actor | 
+| **Flow** |1. The backend sends the search results to the frontend <br>2. The front end displays the search results for the actor | 
 | **Exceptions** | No search results were found, which will show an error that their search returned no results | 
 | **Includes**| US 01 |
 | **Extends** | |
@@ -136,7 +136,7 @@ US 02.02: Search Result Ordering
 | **Trigger** | The response is received from the backend query after a search request is sent |
 | **PreCondition** | A search request was sent by the actor |
 | **PostCondition**| All words matching the seach are displayed with their definition and dictionary source in order of their weighted computational model|
-| **Flow** | 1.The search results are sorted<br> 2.The backend sends the search results to the frontend <br>3. The front end displays the search results for the actor  | 
+| **Flow** | 1. The search results are sorted<br>2. The backend sends the search results to the frontend <br>3. The front end displays the search results for the actor  | 
 | **Exceptions** | | 
 | **Includes**| US 02.02 |
 | **Extends** | |
@@ -255,7 +255,7 @@ US 04.03: Paradigm Language Modification
 | **Trigger** | The actor toggles the button to show either SRO or syllabic format |
 | **PreCondition** | Paradigms are shown in the default format (Standard Roman Orthography) |
 | **PostCondition**| Paradigms can be viewed in either SRO or syllabic form |
-| **Flow** | 1.The inflectional paradigms are displayed<br>2.The actor toggles the button to choose between formats<br>3.The actor views the inflectional paradigms in their chosen format | 
+| **Flow** | 1. The inflectional paradigms are displayed<br>2. The actor toggles the button to choose between formats<br>3. The actor views the inflectional paradigms in their chosen format | 
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | US 04.01<br>US 04.02|
@@ -328,7 +328,7 @@ US 06.01: Browser Extension Functionality
 | **Trigger| An actor clicks on a cree word in an external webpage |
 | **PreCondition** | A cree word exists in an external web page |
 | **PostCondition**| The english translation and definition is shown in an over-window display |
-| **Flow** | 1.A cree word is highlighted<br>2.The actor clicks on the highlighted cree word<br>3. An over-window display is shown with the english translation and definition | 
+| **Flow** | 1. A cree word is highlighted<br>2. The actor clicks on the highlighted cree word<br>3. An over-window display is shown with the english translation and definition | 
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | |
@@ -347,7 +347,7 @@ US 07.01: Offered Browser Support
 | **Trigger** | An actor opens the webpage on either a smartphone or Internet Explorer 11 |
 | **PreCondition** | The actor has a smartphone or Internet Explorer 11 and is connected to the internet|
 | **PostCondition**| The webpage is shown with full functionality |
-| **Flow** | 1.The actor navigates to our webpage on either a smartphone or Internet Explorer 11<br>2. The webpage is displayed to the actor in fully functional form | 
+| **Flow** | 1. The actor navigates to our webpage on either a smartphone or Internet Explorer 11<br>2. The webpage is displayed to the actor in fully functional form | 
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | |
@@ -369,7 +369,7 @@ US 08.01: Basic Offline Functionality
 | **Trigger** | The actor attempts to access definitions and paradigms |
 | **PreCondition** | The actor is not connected to the internet  |
 | **PostCondition**| The definitions and paradigms are displayed to the user, despite their lack of connectivity |
-| **Flow** | 1.The actor attempts to access the definitions and paradigms<br>2. The system recognizes the actor is offline<br>3. The system displays the definitions and paradigms | 
+| **Flow** | 1. The actor attempts to access the definitions and paradigms<br>2. The system recognizes the actor is offline<br>3. The system displays the definitions and paradigms | 
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | |
@@ -441,24 +441,8 @@ US 09.03: Web-Crawler Optimization
 | **Trigger** | A user of the system searches a popular search engine for a word, and cree dictionary has results available there |
 | **PreCondition** | The word exists inside cree dictionary |
 | **PostCondition**| The word appears in the search engine's search results |
-| **Flow** | 1.A user of the system searches the search engine for a cree word<br>2.Some of the search engine's results returned are from the cree dictionary domain<br>3.The user can select the search result and be brought to the relevant page in cree dictionary | 
+| **Flow** | 1. A user of the system searches the search engine for a cree word<br>2. Some of the search engine's results returned are from the cree dictionary domain<br>3. The user can select the search result and be brought to the relevant page in cree dictionary | 
 | **Exceptions** | The word does not exist inside cree dictionary, and therefore will not appear in the search engine's results| 
-| **Includes**| |
-| **Extends** | |
-| **Related Artifacts** |  |
-
-US 09.04: Refactoring
-* US 09.04.01: As a software maintainer, I want a clear refactor plan that describes how the codebase can be accommodated to add features in the future. Refactoring implies the presence of automated testing.
-
-|  Category | Description |   
-|---|---|  
-| **Participating Actors** | Software Maintainer  |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |  | 
-| **Exceptions** | | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -470,12 +454,12 @@ US 09.05: Continuous Integration
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Software Maintainer  |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |  | 
-| **Exceptions** | | 
+| **Goal** | Updates to the code are first testing through continous integration, and then deployed to production upon the passing of a build |
+| **Trigger** | A push of new code is executed |
+| **PreCondition** | The code is created by the software maintainer |
+| **PostCondition**| The passed code is deployed to production |
+| **Flow** | 1. The software maintainer pushes code to the continous integration system<br>2. The continuous integration system tests the pushed code<br>3. The code is automatically pushed to production upon a pass | 
+| **Exceptions** | The code does not pass, in which it is rejected and the software maintainer is notified of failed test cases| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -486,27 +470,11 @@ US 09.06: Code Style
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Software Maintainer  |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |  | 
-| **Exceptions** | | 
-| **Includes**| |
-| **Extends** | |
-| **Related Artifacts** |  |
-
-US 09.07: Documentation
-* US 09.07.01: As a software maintainer, I want documentation for all subsystems.
-
-|  Category | Description |   
-|---|---|  
-| **Participating Actors** | Software Maintainer  |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |  | 
+| **Goal** | A code style is automatically enforced |
+| **Trigger** | New code is added |
+| **PreCondition** | A code style formatting is specified |
+| **PostCondition**| Code that does not fit this formatting is rejected, and code that does is allowed |
+| **Flow** | 1. New code is implemented<br>2. The style guide with enforce its constraints<br>3. It will allow or reject the code changes  | 
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | |
@@ -518,11 +486,11 @@ US 09.08: Development Environment
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Software Maintainer  |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |  | 
+| **Goal** | A new development environment can be deployed with a single, easy-to-type command |
+| **Trigger** | The command is typed |
+| **PreCondition** | The development environment does not already exist |
+| **PostCondition**| The new development environment is deployed |
+| **Flow** | 1. The software maintainer types the command<br>2. The new development environment is deployed | 
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | |
@@ -534,44 +502,11 @@ US 09.09: Testing
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Software Maintainer  |
-| **Goal** |  |
+| **Goal** | To know the test coverage of the primary branch |
 | **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |  | 
-| **Exceptions** | | 
-| **Includes**| |
-| **Extends** | |
-| **Related Artifacts** |  |
-
-US 09.10: Hosting
-* US 09.10.01: As a software maintainer, I want the site to be hosted exclusively over HTTPS.
-* US 09.10.02: As a software maintainer, I want the server to do the minimum amount of work per each request—especially when rendering a page containing a paradigm.
-
-|  Category | Description |   
-|---|---|  
-| **Participating Actors** | Software Maintainer  |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |  | 
-| **Exceptions** | | 
-| **Includes**| |
-| **Extends** | |
-| **Related Artifacts** |  |
-
-US 09.11: String Formatting
-* US 09.11.01: As a software maintainer, I want strings to be stored and compared using the NFC Unicode normalization form.
-
-|  Category | Description |   
-|---|---|  
-| **Participating Actors** | Software Maintainer  |
-| **Goal** |  |
-| **Trigger** |  |
-| **PreCondition** |  |
-| **PostCondition**|  |
-| **Flow** |  | 
+| **PreCondition** | There are tests and code in the primary branch |
+| **PostCondition**| The test coverage is displayed to the software maintainer |
+| **Flow** | 1. The test coverage is calculated<br>2. The test coverage is shown | 
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | |
