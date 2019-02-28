@@ -7,3 +7,5 @@
 |**Circumflexes**|A diacritical mark: a chevron-shaped marking ( ˆ ) placed above a letter, usually a vowel https://en.wikipedia.org/wiki/Circumflex|
 |**Standard Roman Orthography**|A standard roman orthography (SRO) is one that exactly matches the syllabic standard orthography. (https://www.eastcree.org/cree/en/grammar/spelling-east-cree/southern/sro/)|
 |**Inflectional Paradigm**|The complete set of related word-forms associated with a given lexeme (lemma) https://www.scribd.com/doc/70412254/Inflectional-Paradigms-Morphology-Dr-Shadia-Yousef-Banjar|
+|**Cree Language Learner**||
+|**Cree Language Instructor**||
