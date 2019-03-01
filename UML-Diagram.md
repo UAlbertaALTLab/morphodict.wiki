@@ -1,1 +1,0 @@
-![UML_Diagram](http://cosh.em.slouple.com/CMPUT401/UML.png)
