@@ -17,3 +17,5 @@
 ## [Glossary](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Glossary)
 
 ## [Similar Product](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Similar-Product)
+
+## [Meeting Minutes](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Meeting-Minutes)
