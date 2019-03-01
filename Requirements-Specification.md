@@ -447,6 +447,9 @@ US 09.03: Web-Crawler Optimization
 | **Extends** | |
 | **Related Artifacts** |  |
 
+US 09.04: Refactoring
+* US 09.04.01: As a software maintainer, I want a clear refactor plan that describes how the codebase can be accommodated to add features in the future. Refactoring implies the presence of automated testing.
+
 US 09.05: Continuous Integration
 * US 09.05.01: As a software maintainer, I want tests to automatically run in continuous integration on push.
 * US 09.05.02: As a software maintainer, I want changes deployed to production automatically when the build passes continuous integration.
@@ -480,6 +483,9 @@ US 09.06: Code Style
 | **Extends** | |
 | **Related Artifacts** |  |
 
+US 09.07: Documentation
+* US 09.07.01: As a software maintainer, I want documentation for all subsystems.
+
 US 09.08: Development Environment
 * US 09.08.01: As a software maintainer, I want to set up a new development environment with a single, easy-to-type command.
 
@@ -497,6 +503,8 @@ US 09.08: Development Environment
 | **Related Artifacts** |  |
 
 US 09.09: Testing
+US 09.06: Code Style
+* US 09.06.01: As a software maintainer, I want a code style guide to automatically be enforce
 * US 09.09.01: As a software maintainer, I want to know the test coverage of the primary branch.
 
 |  Category | Description |   
@@ -511,3 +519,6 @@ US 09.09: Testing
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
+
+
+
