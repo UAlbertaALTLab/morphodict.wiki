@@ -1,3 +1,5 @@
+## React Class Diagram
+![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/React_Class_Diagram.png)
 ## Import Sprint 2
 ![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/Import_Sprint2_Revised.png)
 ## Class Models
