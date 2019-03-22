@@ -30,3 +30,27 @@
 12. Use cases do not cover the architectural requirements. (eg. As an administrator, I want the ability to import new words)
 13. Use cases could be broken down. It's hard to tell if they're incomplete as they are not specific enough.
 14. No numbering/indication of which ones belong to MVP
+
+# Sprint 2 Marks
+
+##Breakdown
+
+| Component                  | Mark   |
+|----------------------------|--------|
+| Requirements Revised		 | 5/5  |
+| UI Navigation Diagram      | 20/20  |
+| Detailed Design          	| 10/20  |
+| Codebase           		| 20/30  |
+| Tests           			| 2/10  |
+| Meetings                   | 5/10  |
+| Wildcard                   | 3/5    |
+| Total                      | 65/100 |
+
+1. Missing tests
+2. App was not mobile friendly
+3. No deployment to review
+4. Missing class diagram
+5. "Not a sequence diagram due to the Importer multiprocessor nature". Am I not supposed to interpret this as a sequence diagram? 
+6. Your sequence diagram does not reflect the workflow of the application when it is running for users..
+7. Recommend following git flow.
+8. React components should live in their own folders

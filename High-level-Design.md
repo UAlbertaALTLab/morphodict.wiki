@@ -1,5 +1,13 @@
-## Import Sprint 2
-![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/Import_Sprint2.png)
+## React Sequence Diagram
+![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/React_Sequence_Diagram.png)
+## React Class Diagram
+![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/React_Class_Diagram.png)
+## Search Flow Chart
+![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/Search_Flow_Chart.png)
+## DisplayWord Chart
+![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/DisplayWord_Flow_Chart.png)
+## Import Sprint 3
+![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/Import_Sprint2_Revised.png)
 ## Class Models
 ![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/UML.png)
 ## Import Sprint 1
