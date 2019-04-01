@@ -56,6 +56,8 @@
 8. React components should live in their own folders
 
 
+* Note: Mark has been adjusted from 65 to 75
+
 # Sprint 3 Marks
 
 
