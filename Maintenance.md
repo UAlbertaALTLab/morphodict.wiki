@@ -1,3 +1,15 @@
+## Update Source Code
+> git pull\
+> npm install\
+> npm run build\
+> source env/bin/activate\
+> pip install -r requirements.txt\
+> cd CreeDictionary\
+> ./manage.py migrate\
+> ./manage.py collectstatic\
+> deactivate\
+> sudo systemctl restart apache2
+
 ## Update XML Dictionary Source
 - Replace files in CreeDictionary/API/dictionaries
 - Build Database
