@@ -2,7 +2,6 @@
 - [Special Dependencies](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Install-Special-Dependencies)
 
 # Linux
-### Recommended Swap Size 10G
 > sudo apt-get install python3-pip apache2 libapache2-mod-wsgi-py3 npm\
 > sudo pip3 install virtualenv\
 > cd /opt\
