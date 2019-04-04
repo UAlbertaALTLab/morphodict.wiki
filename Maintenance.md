@@ -13,5 +13,6 @@
 
 
 ## Build Database
-> cd DictionaryImporter
+Change file names in DictionaryImporter.py if needed
+> cd DictionaryImporter\
 > python3 DictionaryImporter.py
