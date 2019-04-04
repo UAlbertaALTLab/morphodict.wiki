@@ -1,12 +1,10 @@
-# Prerequisites:
+# Relevant Page:
 - [Special Dependencies](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Install-Special-Dependencies)
 
 # Linux
-- Clone Repo
-- Follow https://www.digitalocean.com/community/tutorials/how-to-serve-django-applications-with-apache-and-mod_wsgi-on-ubuntu-16-04
-
-> sudo apt-get install python3-pip apache2 libapache2-mod-wsgi-py3 npm\
-> sudo pip3 install virtualenv\
+### Recommended Swap Size 10G
+> sudo apt-get install python3-pip apache2 libapache2-mod-wsgi-py3 python3.7 npm\
+> sudo python3.7 -m pip install virtualenv\
 > cd /opt\
 > sudo git clone https://github.com/cmput401-winter2019/cree-intelligent-dictionary.git \
 > sudo chmod 777 -R cree-intelligent-dictionary\
@@ -17,6 +15,40 @@
 > source env/bin/activate\
 > pip install -r requirements.txt\
 > cd CreeDictionary\
-> ./manage.py migrate
+> ./manage.py migrate\
+> ./manage.py collectstatic\
+> deactivate\
+> sudo ufw allow 'Apache Full'
 
+- Upload dictionary XML as specified in Special Dependencies
+
+> source env/bin/activate\
+> cd DictionaryImporter\
+> python ./DictionaryImporter.py
+> deactivate
+- Ctrl + C if stuck on Done SQL CleanUp
+- Then follow https://www.digitalocean.com/community/tutorials/how-to-serve-django-applications-with-apache-and-mod_wsgi-on-ubuntu-16-04#configure-apache
+
+Example added text:
+
+        Alias /static /opt/cree-intelligent-dictionary/CreeDictionary/static
+
+        <Directory /opt/cree-intelligent-dictionary/CreeDictionary/static>
+                Require all granted
+        </Directory>
+
+        <Directory /opt/cree-intelligent-dictionary/CreeDictionary/CreeDictionary>
+                <Files wsgi.py>
+                        Require all granted
+                </Files>
+        </Directory>
+
+        WSGIDaemonProcess CreeDictionary python-home=/opt/cree-intelligent-dictionary/env python-path=/opt/cree-intelligent-dictionary/CreeDictionary
+        WSGIProcessGroup CreeDictionary
+        WSGIScriptAlias / /opt/cree-intelligent-dictionary/CreeDictionary/CreeDictionary/wsgi.py
+
+> cd ../\
+> cd CreeDictionary\
+> sudo chown :www-data db.sqlite3\
+> sudo systemctl restart apache2
 
