@@ -1,7 +1,7 @@
 # Support Other Languages
 ### - Change Database Scheme / Django Model
 - Create new relation table for lemma and word so that a word can contain multiple lemmas
-- Combine Attribute and InflectionForm together into a single table Property where it links a word (instead of just Lemma or Inflection) to a property(+N, +A, +V, "1s", etc)
+- Combine Attribute and InflectionForm together into a single table Property where it links a word (instead of just Lemma or Inflection) to a property(+N, +A, +V, 1s, etc)
 - A word does not have to be a lemma or an inflection
 - For example: ni-nehiyawi-kiskiwahamakosin
 - word.context = ni-nehiyawi-kiskiwahamakosin
