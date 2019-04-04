@@ -11,7 +11,7 @@
 > cd cree-intelligent-dictionary\
 > npm install\
 > npm run build\
-> virtualenv env\
+> virtualenv -p /usr/bin/python3.7 env/\
 > source env/bin/activate\
 > pip install -r requirements.txt\
 > cd CreeDictionary\
@@ -29,7 +29,7 @@
 - Ctrl + C if stuck on Done SQL CleanUp
 - Then follow https://www.digitalocean.com/community/tutorials/how-to-serve-django-applications-with-apache-and-mod_wsgi-on-ubuntu-16-04#configure-apache
 
-Example added text:
+Example added text to /etc/apache2/sites-available/000-default.conf:
 
         Alias /static /opt/cree-intelligent-dictionary/CreeDictionary/static
 
