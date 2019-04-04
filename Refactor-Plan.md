@@ -23,5 +23,14 @@ This should give enough flexibility for support different languages.
 - Update DictionaryImporter.py to take in a DB connection instead of just sqlite3 db filename.
 
 # CSS Template
+* The CSS Template we currently using, uses BootStrap v4 
+### - Change Template that use Bootstrap
+* Put downloaded new template file to ../CreeDictionary/React/static/cssTemplate folder
+* Replace the link path for stylesheet in index.html
+### - Change Template that does not use BootStrap
+* Put downloaded new template file to ../CreeDictionary/React/static/cssTemplate folder
+* Replace the link path for stylesheet in index.html
+* Then the className will be needed to change according to the template using
+
 
 # IE 11
