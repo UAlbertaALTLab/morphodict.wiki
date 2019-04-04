@@ -1,0 +1,23 @@
+# Prerequisites:
+- [HFST](https://github.com/hfst/hfst#installation-from-the-sources)
+- XML Dictionary Files
+
+# Windows
+- Download HFST Windows binary
+- Place binary in the project root directory
+- Ex:
+  - cree-intelligent-dictionary\hfst\
+  - cree-intelligent-dictionary\hfst\bin
+  - cree-intelligent-dictionary\hfst\include
+
+- Acquire XML dictionary file
+- Place it in CreeDictionary\API\dictionaries
+- Ex:
+  - CreeDictionary\API\dictionaries\crkeng.xml
+
+# Linux
+- Install HFST Debian package
+- Acquire XML dictionary file
+- Place it in CreeDictionary\API\dictionaries
+- Ex:
+  - CreeDictionary/API/dictionaries/crkeng.xml
