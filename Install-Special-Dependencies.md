@@ -17,6 +17,7 @@
 
 # Linux
 - Install HFST Debian package
+  - > sudo apt-get install -y hfst
 - Acquire XML dictionary file
 - Place it in CreeDictionary\API\dictionaries
 - Ex:
