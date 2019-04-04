@@ -1,5 +1,5 @@
 # Prerequisites:
-- [HFST](https://github.com/hfst/hfst#installation-from-the-sources)
+- [HFST](https://github.com/hfst/hfst#installation-packages-for-debian-and-ubuntu)
 - XML Dictionary Files
 
 # Windows
