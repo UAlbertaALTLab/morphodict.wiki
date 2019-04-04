@@ -3,6 +3,7 @@
 
 # Install
 > git clone https://github.com/cmput401-winter2019/cree-intelligent-dictionary.git \
+> cd cree-intelligent-dictionary\
 > pip3 install -r requirements.txt\
 > npm install\
 > npm run dev
