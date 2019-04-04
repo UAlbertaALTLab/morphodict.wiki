@@ -7,6 +7,19 @@
 > npm install\
 > npm run dev
 
-## Run Development Server
+# [Build Database](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Maintenance#build-database)
+
+# Run Development Server
 > cd CreeDictionary\
 > python3 manage.py runserver
+
+# Run Tests
+#### Django
+> python CreeDictionary/manage.py test API
+
+#### Front-end
+> npm run e2e
+
+#### Importer
+> cd DictionaryImporter
+> ./RunTest.sh
