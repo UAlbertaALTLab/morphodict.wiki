@@ -5,8 +5,8 @@
 > source env/bin/activate\
 > pip install -r requirements.txt\
 > cd CreeDictionary\
-> ./manage.py migrate\
-> ./manage.py collectstatic\
+> python ./manage.py migrate\
+> python ./manage.py collectstatic\
 > deactivate\
 > sudo systemctl restart apache2
 ### *CHANGE DEBUG TO False IN CreeDictionary/CreeDictionary/settings.py*
