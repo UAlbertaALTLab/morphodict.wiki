@@ -1,5 +1,5 @@
 ## React Sequence Diagram
-![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/React_Sequence_Diagram.png)
+![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/React_Sequence_Diagram_Sprint4.png)
 ## React Class Diagram
 ![UML](http://cosh.em.slouple.com/CMPUT401/High-level%20Design/React_Class_Diagram.png)
 ## Search Flow Chart
