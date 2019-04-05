@@ -16,7 +16,7 @@
 
 # Run Tests
 #### Django
-> python CreeDictionary/manage.py test API
+> python CreeDictionary/manage.py test API --keepdb
 
 #### Front-end
 > npm run e2e
