@@ -37,3 +37,6 @@ This should give enough flexibility for support different languages.
 
 
 # IE 11
+* Current website does not work with IE 11 due to the use of Promise in Javascript.
+* Remove the usage of Promise and include a third-party Promise library like BlueBird instead.
+* Convert current ES6 Javascript to another one with ES5 using Babel.
