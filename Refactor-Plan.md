@@ -31,6 +31,9 @@ This should give enough flexibility for support different languages.
 * Put downloaded new template file to ../CreeDictionary/React/static/cssTemplate folder
 * Replace the link path for stylesheet in index.html
 * Then the className will be needed to change according to the template using
+### - Format for Paradigm Table layout files
+* The displayWords.js file assumes layout files will be of the format [type]-[depth].tsv (I.e. na-basic.tsv). If this is not the format to be used, the equation for building the query to the server in the generateParadigms function will need to be altered.
+* If the language utilized doesn't follow the "basic","extended", and "full" formatting, the render function where the table outlines and id's are created will need to be modified, as the function fills these. Furthermore, whatever name is created for the table will need to be of the form "[depth]table" (I.e. "basictable"). If the table name does not follow this format, the 'name' variable will need to be modified in displayParadigms to add whichever suffix in place of "table" is necessary.
 
 
 # IE 11
