@@ -9,7 +9,7 @@
 > ./manage.py collectstatic\
 > deactivate\
 > sudo systemctl restart apache2
-### *CHANGE DEBUG to False in CreeDictionary/CreeDictionary/settings.py*
+### *CHANGE DEBUG TO False IN CreeDictionary/CreeDictionary/settings.py*
 
 ## Update XML Dictionary Source
 - Replace files in CreeDictionary/API/dictionaries
