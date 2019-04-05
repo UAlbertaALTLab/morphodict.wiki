@@ -50,4 +50,6 @@ Example added text to /etc/apache2/sites-available/000-default.conf:
 > sudo chown :www-data db.sqlite3\
 > sudo systemctl restart apache2
 
+### *CHANGE DEBUG TO False IN CreeDictionary/CreeDictionary/settings.py*
+
 ## For updating the deployment, see [Maintenance](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Maintenance#update-source-code)
