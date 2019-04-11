@@ -83,3 +83,23 @@
 8. Folder structure is a little bit confusing/messy. For example, under the React folder, there's a cypress folder but the cypress.json file is not under the Cypress folder.  Additionally, why are there django files within the React folder? And what is the difference between CreeDictionary and API folder? Are they for the same web server?
 9. Missing some e2e/integration tests. Backend tests seem a bit "happy path" as they assume that the whole system runs end to end (no mocking)
 10. Styling on the mobile app looks like it could use some refinement; pleas ensure you check this before the final sprint.
+
+
+# Sprint 4 Marks
+
+| Component                  | Mark   |
+|----------------------------|--------|
+| Code and Documents Sync		 | 5/10  |
+| Deployment/Env Documentation     | 10/10  |
+| Codebase           		| 30/35  |
+| Tests           			| 20/20  |
+| Meetings                   | 10/10  |
+| Wildcard                   | 10/15    |
+| Total                      | 85/100 |
+
+## Comments
+
+1. Inconsistent naming/misnaming of files/variables. (eg. locales, not locals). 
+2. General lack of polish in portions of the app (eg. No Result instead of No results, lack of mobile friendly gestures, search bar slightly off kilter)
+3. Missing a user manual? 
+4. Missing high level architecture diagram/deployment diagram
