@@ -1,5 +1,5 @@
 ### Search
-**/Search/\{QueryString\}**
+**/_search/\{QueryString\}**
 
 The parameter query string can be anything such as:
 - English word
@@ -30,7 +30,7 @@ A JSON Object will be returned. The structure is:
 
 
 ### DisplayWord
-**/DisplayWord/\{Lemma\}**
+**/_displayWord/\{Lemma\}**
 
 The parameter Lemma must be in its exact SRO form.
 
