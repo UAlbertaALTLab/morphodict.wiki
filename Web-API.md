@@ -1,5 +1,5 @@
 ### Search
-**/_search/\{QueryString\}**
+**/cree-dictionary/_search/\{QueryString\}**
 
 The parameter query string can be anything such as:
 - English word
@@ -30,7 +30,7 @@ A JSON Object will be returned. The structure is:
 
 
 ### DisplayWord
-**/_displayWord/\{Lemma\}**
+**/cree-dictionary/_displayWord/\{Lemma\}**
 
 The parameter Lemma must be in its exact SRO form.
 
@@ -50,3 +50,25 @@ A JSON Object will be returned. The structure is:
     - "context" The definition itself
     - "source" Dictionary Source
     - "fk_word" Word Unique ID
+
+### TranslateWord
+**/cree-dictionary/_translate-cree/\{CreeWord\}**
+
+The parameter CreeWord can be inflected or un-accented.
+
+A JSON Dictionary will be returned. For word `niskak`, it looks like:
+```json
+    {'translation':
+        [{'lemma':'niskak','analysis':'+N+A+Pl', 'definitions':[{'definition':'goose', 'source':'cw'}, {...}]},
+         {...},
+         {...},]
+    }
+```
+ The structure is:
+
+- "translation" is an array of translations and analyses of \{CreeWord\}, recognized as differently inflected lemmas. 
+  - "lemma" is a string of the analyzed lemma, which can be different from \{CreeWord\}.
+  - "analysis" is the inflection tags of the lemma.
+  - "definitions" is an array of dictionaries, which are definitions given by different souces.
+    - "definition" is the English definition of the lemma given by a specific source
+    - "source" is the source of the definition
