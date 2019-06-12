@@ -51,7 +51,7 @@ A JSON Object will be returned. The structure is:
     - "source" Dictionary Source
     - "fk_word" Word Unique ID
 
-### TranslateWord
+### TranslateCree
 **/cree-dictionary/_translate-cree/\{CreeWord\}**
 
 The parameter CreeWord can be inflected or un-accented.
