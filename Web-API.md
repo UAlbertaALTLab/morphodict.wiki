@@ -58,10 +58,26 @@ The parameter CreeWord can be inflected or un-accented.
 
 A JSON Dictionary will be returned. For word `niskak`, it looks like:
 ```json
-{'translation': [{'lemma': 'niska', 'analysis': '+N+A+Sg',
-                  'definitions': [{'definition': 'goose', 'source': 'MD'}, {'definition': 'goose', 'source': 'CW'}]},
-                 {'lemma': 'niska', 'analysis': '+N+A+Obv',
-                  'definitions': [{'definition': 'goose', 'source': 'MD'}, {'definition': 'goose', 'source': 'CW'}]}]}
+{
+    "translation": [
+        {
+            "lemma": "niska",
+            "analysis": "+N+A+Sg",
+            "definitions": [
+                {"definition": "goose", "source": "MD"},
+                {"definition": "goose", "source": "CW"},
+            ],
+        },
+        {
+            "lemma": "niska",
+            "analysis": "+N+A+Obv",
+            "definitions": [
+                {"definition": "goose", "source": "MD"},
+                {"definition": "goose", "source": "CW"},
+            ],
+        },
+    ]
+}
 ```
  The structure is:
 
