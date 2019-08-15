@@ -13,7 +13,7 @@
 
     On Windows:
 
-    > Not tested. What's possible: download hfstol binary file. Use `doskey` to alias `hfst-optimized-lookup`.
+    > Not tested. What's possible: download hfstol binary file. Use `doskey` to alias as `hfst-optimized-lookup`.
 
     For help, see [HFSTOL installation guide](https://github.com/hfst/hfst#installation-packages-for-debian-and-ubuntu)
 
