@@ -5,7 +5,7 @@
 
     On Linux:
 
-    > $ sudo apt-get install -y hfst
+    > `$ sudo apt-get install -y hfst`
 
     On Mac:
 
