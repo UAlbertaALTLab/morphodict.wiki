@@ -9,11 +9,11 @@
 
     On Mac:
 
-    > Not tested
+    > Not tested. `$ brew install hfst`
 
     On Windows:
 
-    > Not tested. What's possible: download hfstol binary file. Use `doskey` to alias as `hfst-optimized-lookup`.
+    > Not tested. Download hfstol binary file. Use `doskey` to alias as `hfst-optimized-lookup` if nessasary.
 
     For help, see [HFSTOL installation guide](https://github.com/hfst/hfst#installation-packages-for-debian-and-ubuntu)
 
