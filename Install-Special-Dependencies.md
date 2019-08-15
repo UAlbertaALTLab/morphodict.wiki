@@ -1,24 +1,25 @@
 # Prerequisites:
-- [HFST](https://github.com/hfst/hfst#installation-packages-for-debian-and-ubuntu)
+- Install HFST
+
+    Make sure `hfst-optimized-lookup` is a recognizable command on the terminal
+
+    On Linux:
+
+    > $ sudo apt-get install -y hfst
+
+    On Mac:
+
+    > Not tested
+
+    On Windows:
+
+    > Not tested. What's possible: download hfstol binary file. Use `doskey` to alias `hfst-optimized-lookup`.
+
+    For help, see [HFSTOL installation guide](https://github.com/hfst/hfst#installation-packages-for-debian-and-ubuntu)
+
+
 - XML Dictionary Files
 
-# Windows
-- Download HFST Windows binary
-- Place binary in the project root directory
-- Ex:
-  - cree-intelligent-dictionary\hfst\
-  - cree-intelligent-dictionary\hfst\bin
-  - cree-intelligent-dictionary\hfst\include
+   Download `crkeng.xml` and `engcrk.xml` and place them under `CreeDictionary/res/dictionaries/`
 
-- Acquire XML dictionary file
-- Place it in CreeDictionary\API\dictionaries
-- Ex:
-  - CreeDictionary\API\dictionaries\crkeng.xml
-
-# Linux
-- Install HFST Debian package
-  - > sudo apt-get install -y hfst
-- Acquire XML dictionary file
-- Place it in CreeDictionary\API\dictionaries
-- Ex:
-  - CreeDictionary/API/dictionaries/crkeng.xml
+   These files are copyright protected and not allowed on github. Ask coworkers, or download from production server under the same directory. On server sapir. The direcotry is `/opt/cree-intelligent-dictionary/CreeDictionary/res/dictionaries/`
