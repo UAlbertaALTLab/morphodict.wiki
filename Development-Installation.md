@@ -1,25 +1,25 @@
 # Prerequisites:
-- [Special Dependencies](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Install-Special-Dependencies)
+- Install HFST
 
-# Install
-- `$ git clone https://github.com/UAlbertaALTLab/cree-intelligent-dictionary.git`
-- `$ cd cree-intelligent-dictionary`
-- Use your python environment of choice with python 3.5+ (venv/pipenv/system interpreter)
-- `$ pip install -r requirements.txt`
+    Make sure `hfst-optimized-lookup` is a recognizable command on the terminal
 
-# [Build Database](https://github.com/cmput401-winter2019/cree-intelligent-dictionary/wiki/Maintenance#build-database)
+    On Linux:
 
-# Run Development Server
-> cd CreeDictionary\
-> python3 manage.py runserver
+    > `$ sudo apt-get install -y hfst`
 
-# Run Tests
-#### Django
-> python CreeDictionary/manage.py test API --keepdb
+    On Mac:
 
-#### Front-end
-> npm run e2e
+    > Not tested. `$ brew install hfst`
 
-#### Importer
-> cd DictionaryImporter
-> ./RunTest.sh
+    On Windows:
+
+    > Not tested. Download hfstol binary file. Use `doskey` to alias as `hfst-optimized-lookup` if nessasary.
+
+    For help, see [HFSTOL installation guide](https://github.com/hfst/hfst#installation-packages-for-debian-and-ubuntu)
+
+
+- XML Dictionary Files
+
+   Download `crkeng.xml` and `engcrk.xml` and place them under `CreeDictionary/res/dictionaries/`
+
+   These files are copyright protected and not allowed on github. Ask coworkers, or download from production server under the same directory. On server sapir. The direcotry is `/opt/cree-intelligent-dictionary/CreeDictionary/res/dictionaries/`
